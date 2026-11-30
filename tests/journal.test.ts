@@ -498,3 +498,37 @@ test('fire safety article separates hazardous storage, charging, equipment and e
   assert.equal(article.relatedSlugs?.length, 2);
   for (const slug of article.relatedSlugs ?? []) assert.ok(findPublishedArticle(slug));
 });
+
+test('insurance article separates building, contents, vehicles, liability and perils', () => {
+  const article = findPublishedArticle('osaka-garage-house-insurance-checklist');
+  assert.ok(article);
+  assert.equal(article.publishedAt, '2026-11-30');
+  assert.ok(article.title.includes('保険は何を確認する？'));
+  assert.equal(article.checklist?.length, 10);
+  assert.ok(article.sections.length >= 7);
+  const table = article.sections[0].table;
+  assert.ok(table);
+  assert.equal(table.rows.length, 5);
+  for (const row of table.rows) assert.equal(row.length, table.headers.length);
+  const body = article.sections.flatMap(section => section.paragraphs).join('\n');
+  assert.ok(body.includes('建物と家財を別々に契約'));
+  assert.ok(body.includes('自動車は保険の対象にならない'));
+  assert.ok(body.includes('借家人賠償責任'));
+  assert.ok(body.includes('個人賠償責任'));
+  assert.ok(body.includes('補償の確定、保険金支払い'));
+  assert.ok(!body.includes('ガレージ幅'));
+  assert.ok(!body.includes('ガレージ奥行'));
+  assert.ok(article.image && existsSync(`public${article.image}`));
+  assert.ok(article.imageCaption?.includes('実在物件・車両・保険証券・事故現場の写真ではありません'));
+  const png = readFileSync(`public${article.image}`);
+  assert.equal(png.readUInt32BE(16), 1200);
+  assert.equal(png.readUInt32BE(20), 630);
+  assert.ok(png.length < 150_000);
+  assert.equal(article.sources?.length, 6);
+  for (const source of article.sources ?? []) {
+    assert.ok(['www.fsa.go.jp', 'www.sonpo.or.jp', 'soudanguide.sonpo.or.jp', 'www.mlit.go.jp'].includes(new URL(source.url).hostname));
+    assert.equal(source.checkedAt, article.updatedAt);
+  }
+  assert.equal(article.relatedSlugs?.length, 2);
+  for (const slug of article.relatedSlugs ?? []) assert.ok(findPublishedArticle(slug));
+});
