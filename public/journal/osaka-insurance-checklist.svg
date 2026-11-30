@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">大阪のガレージハウスの保険を5項目に分ける図解</title>
+  <desc id="desc">建物、家財、車両、賠償、災害条件を分け、対象、事故原因、限度額、対象外を書面で確認する流れ</desc>
+  <rect width="1200" height="630" fill="#f3f0e9"/>
+  <rect width="1200" height="10" fill="#1d2120"/>
+  <g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" fill="#1d2120">
+    <text x="72" y="72" font-size="18" letter-spacing="6" fill="#626765">GARAGE LIFE / OSAKA</text>
+    <text x="72" y="132" font-family="'Noto Serif JP','Yu Mincho',serif" font-size="43" font-weight="700">ガレージの保険を、ひとつと思わない。</text>
+    <text x="72" y="177" font-size="21" letter-spacing="1" fill="#656966">建物、家財、車両、賠償、災害条件。5つに分けて確認する。</text>
+    <line x1="72" y1="220" x2="1128" y2="220" stroke="#c9c7c0" stroke-width="1.5"/>
+
+    <g transform="translate(72 258)">
+      <rect width="192" height="218" fill="#fff" stroke="#d4d1c9" stroke-width="1.5"/>
+      <circle cx="34" cy="35" r="17" fill="#1d2120"/><text x="34" y="42" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">1</text>
+      <text x="20" y="88" font-size="27" font-weight="700">建物</text>
+      <text x="20" y="124" font-size="16" fill="#656966">住戸・車庫・設備</text>
+      <line x1="20" y1="148" x2="172" y2="148" stroke="#d4d1c9"/>
+      <text x="20" y="184" font-size="15" fill="#464a48">誰の契約か</text>
+      <text x="20" y="208" font-size="15" fill="#464a48">修理窓口まで確認</text>
+    </g>
+    <text x="275" y="374" font-size="28" fill="#8b8e89">→</text>
+    <g transform="translate(287 258)">
+      <rect width="192" height="218" fill="#fff" stroke="#d4d1c9" stroke-width="1.5"/>
+      <circle cx="34" cy="35" r="17" fill="#1d2120"/><text x="34" y="42" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">2</text>
+      <text x="20" y="88" font-size="27" font-weight="700">家財</text>
+      <text x="20" y="124" font-size="16" fill="#656966">工具・タイヤ・用品</text>
+      <line x1="20" y1="148" x2="172" y2="148" stroke="#d4d1c9"/>
+      <text x="20" y="184" font-size="15" fill="#464a48">分類・限度額・保管</text>
+      <text x="20" y="208" font-size="15" fill="#464a48">対象外を確認</text>
+    </g>
+    <text x="490" y="374" font-size="28" fill="#8b8e89">→</text>
+    <g transform="translate(502 258)">
+      <rect width="192" height="218" fill="#1d2120"/>
+      <circle cx="34" cy="35" r="17" fill="#f3f0e9"/><text x="34" y="42" text-anchor="middle" fill="#1d2120" font-size="15" font-weight="700">3</text>
+      <text x="20" y="88" font-size="27" font-weight="700" fill="#fff">車両</text>
+      <text x="20" y="124" font-size="16" fill="#c8cac7">車・バイク本体</text>
+      <line x1="20" y1="148" x2="172" y2="148" stroke="#535856"/>
+      <text x="20" y="184" font-size="15" fill="#e3e3df">住まいの保険と</text>
+      <text x="20" y="208" font-size="15" fill="#e3e3df">分けて確認</text>
+    </g>
+    <text x="705" y="374" font-size="28" fill="#8b8e89">→</text>
+    <g transform="translate(717 258)">
+      <rect width="192" height="218" fill="#fff" stroke="#d4d1c9" stroke-width="1.5"/>
+      <circle cx="34" cy="35" r="17" fill="#1d2120"/><text x="34" y="42" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">4</text>
+      <text x="20" y="88" font-size="27" font-weight="700">賠償</text>
+      <text x="20" y="124" font-size="16" fill="#656966">貸主・隣人・第三者</text>
+      <line x1="20" y1="148" x2="172" y2="148" stroke="#d4d1c9"/>
+      <text x="20" y="184" font-size="15" fill="#464a48">借家人と個人賠償を</text>
+      <text x="20" y="208" font-size="15" fill="#464a48">混同しない</text>
+    </g>
+    <text x="920" y="374" font-size="28" fill="#8b8e89">→</text>
+    <g transform="translate(932 258)">
+      <rect width="196" height="218" fill="#fff" stroke="#d4d1c9" stroke-width="1.5"/>
+      <circle cx="34" cy="35" r="17" fill="#1d2120"/><text x="34" y="42" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">5</text>
+      <text x="20" y="88" font-size="26" font-weight="700">災害条件</text>
+      <text x="20" y="124" font-size="16" fill="#656966">水災・地震・盗難等</text>
+      <line x1="20" y1="148" x2="176" y2="148" stroke="#d4d1c9"/>
+      <text x="20" y="184" font-size="15" fill="#464a48">事故原因ごとに</text>
+      <text x="20" y="208" font-size="15" fill="#464a48">書面で確認</text>
+    </g>
+
+    <line x1="72" y1="526" x2="1128" y2="526" stroke="#c9c7c0" stroke-width="1.5"/>
+    <text x="72" y="566" font-size="16" letter-spacing="3">ORIGINAL EDITORIAL DIAGRAM</text>
+    <text x="72" y="597" font-size="14" fill="#747875">GARAGE HOUSE NAVI / ASC不動産</text>
+    <text x="1128" y="566" text-anchor="end" font-size="15" fill="#5c615e">実在物件・車両・保険証券・事故現場の写真ではありません</text>
+  </g>
+</svg>
