@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">ガレージハウスの道路・出入り確認</title>
+<desc id="desc">道路種別、私道の管理、車の進入、荷下ろし場所の4つの確認項目を示すオリジナル図解。実在物件の写真ではありません。</desc>
+<rect width="1200" height="630" fill="#f3f1e9"/>
+<rect x="54" y="48" width="1092" height="534" rx="26" fill="#fffdf7" stroke="#d8d3c4" stroke-width="2"/>
+<text x="92" y="112" font-family="sans-serif" font-size="24" letter-spacing="5" fill="#68745b">GARAGE HOUSE NAVI / OSAKA</text>
+<text x="92" y="174" font-family="sans-serif" font-size="42" font-weight="700" fill="#20291e">ガレージの外側も、内見しよう。</text>
+<text x="92" y="218" font-family="sans-serif" font-size="23" fill="#65695e">道路の法的な扱いと、毎日の出入りやすさは別々に確認</text>
+<g transform="translate(92 268)">
+<rect width="492" height="112" rx="16" fill="#e9eee4"/>
+<circle cx="52" cy="56" r="28" fill="#34472f"/><text x="52" y="65" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#fff">01</text>
+<text x="100" y="48" font-family="sans-serif" font-size="25" font-weight="700" fill="#273326">道路種別</text><text x="100" y="82" font-family="sans-serif" font-size="18" fill="#596252">自治体の道路参考図・窓口で確認</text>
+</g>
+<g transform="translate(616 268)">
+<rect width="492" height="112" rx="16" fill="#e9eee4"/>
+<circle cx="52" cy="56" r="28" fill="#34472f"/><text x="52" y="65" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#fff">02</text>
+<text x="100" y="48" font-family="sans-serif" font-size="25" font-weight="700" fill="#273326">私道・共有通路</text><text x="100" y="82" font-family="sans-serif" font-size="18" fill="#596252">通行・管理・費用負担を書面で確認</text>
+</g>
+<g transform="translate(92 400)">
+<rect width="492" height="112" rx="16" fill="#f0eadc"/>
+<circle cx="52" cy="56" r="28" fill="#8b7449"/><text x="52" y="65" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#fff">03</text>
+<text x="100" y="48" font-family="sans-serif" font-size="25" font-weight="700" fill="#3b3326">実車で進入確認</text><text x="100" y="82" font-family="sans-serif" font-size="18" fill="#6e6250">道路からシャッターまで一連の動き</text>
+</g>
+<g transform="translate(616 400)">
+<rect width="492" height="112" rx="16" fill="#f0eadc"/>
+<circle cx="52" cy="56" r="28" fill="#8b7449"/><text x="52" y="65" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#fff">04</text>
+<text x="100" y="48" font-family="sans-serif" font-size="25" font-weight="700" fill="#3b3326">荷下ろし・来客</text><text x="100" y="82" font-family="sans-serif" font-size="18" fill="#6e6250">道路上に停車できると決めつけない</text>
+</g>
+<text x="92" y="548" font-family="sans-serif" font-size="15" fill="#77796f">© GARAGE HOUSE NAVI 編集部制作のオリジナル図解｜実在物件の写真ではありません</text>
+</svg>
