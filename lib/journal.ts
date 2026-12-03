@@ -1118,8 +1118,7 @@ const articles: JournalArticle[] = [{
       '気になる物件がある場合は、その物件のページから空室状況や内見、初期費用についてお問い合わせください。希望に合う掲載物件が見つからない場合は、物件リクエストから条件をお送りいただけます。お問い合わせはGARAGE HOUSE NAVIの運営会社、ASC不動産が受け付けます。',
     ]},
   ],
-}
-  {
+}, {
     slug: 'osaka-garage-house-road-access',
     image: '/journal/osaka-road-access.svg',
     imageAlt: 'ガレージハウス探しで確認する、道路種別・敷地への出入り・一時駐車・私道の管理ルールを示したオリジナル図解',
